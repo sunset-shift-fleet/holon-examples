@@ -61,6 +61,11 @@
 			<groupId>com.holon-platform.jdbc</groupId>
 			<artifactId>holon-starter-jdbc-datastore-hikaricp</artifactId>
 		</dependency>
+		<dependency>
+			<groupId>jakarta.inject</groupId>
+			<artifactId>jakarta.inject-api</artifactId>
+			<version>1.0.3</version>
+		</dependency>
 
 		<!-- H2 database -->
 		<dependency>

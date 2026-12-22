@@ -15,6 +15,9 @@
  */
 package com.holonplatform.example.ui.vaadin.app;
 
+import java.io.Serial;
+
+
 import com.vaadin.annotations.Theme;
 import com.vaadin.server.VaadinRequest;
 import com.vaadin.spring.annotation.SpringUI;
@@ -28,6 +31,7 @@ import com.vaadin.spring.annotation.SpringViewDisplay;
 @Theme("valo")
 public class UI extends com.vaadin.ui.UI {
 
+	@Serial
 	private static final long serialVersionUID = -3670410570648963742L;
 
 	@Override

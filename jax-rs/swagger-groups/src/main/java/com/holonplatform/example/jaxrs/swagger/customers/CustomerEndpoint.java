@@ -102,7 +102,7 @@ public class CustomerEndpoint {
 		if (customer == null) {
 			return Response.status(Status.BAD_REQUEST).entity("Missing customer").build();
 		}
-		if (!customer.getValueIfPresent(Customer.ID).isPresent()) {
+		if (customer.getValueIfPresent(Customer.ID).isEmpty()) {
 			return Response.status(Status.BAD_REQUEST).entity("Missing customer id").build();
 		}
 		return getCustomerStore().get(customer.getValue(Customer.ID)).map(p -> {

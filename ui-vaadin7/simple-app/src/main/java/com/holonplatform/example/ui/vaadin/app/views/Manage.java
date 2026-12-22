@@ -15,6 +15,8 @@
  */
 package com.holonplatform.example.ui.vaadin.app.views;
 
+import java.io.Serial;
+
 import javax.annotation.PostConstruct;
 
 import org.springframework.beans.factory.annotation.Autowired;
@@ -42,6 +44,7 @@ import com.vaadin.ui.themes.ValoTheme;
 @SpringView(name = "manage")
 public class Manage extends VerticalLayout implements com.vaadin.navigator.View {
 
+	@Serial
 	private static final long serialVersionUID = 1L;
 
 	@ViewParameter
