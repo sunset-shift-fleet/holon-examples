@@ -21,6 +21,8 @@ import static com.holonplatform.example.ui.vaadin.app.model.Product.TARGET;
 
 import org.springframework.beans.factory.annotation.Autowired;
 
+import java.io.Serial;
+
 import com.holonplatform.core.datastore.Datastore;
 import com.holonplatform.core.exceptions.DataAccessException;
 import com.holonplatform.core.i18n.Caption;
@@ -41,6 +43,7 @@ import com.vaadin.ui.themes.ValoTheme;
 @SpringView(name = "view")
 public class View extends VerticalLayout implements com.vaadin.navigator.View {
 
+	@Serial
 	private static final long serialVersionUID = 1L;
 
 	@ViewParameter

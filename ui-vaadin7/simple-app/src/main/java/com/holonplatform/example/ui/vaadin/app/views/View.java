@@ -27,7 +27,11 @@ import com.holonplatform.vaadin7.components.PropertyViewForm;
 import com.holonplatform.vaadin7.navigator.ViewNavigator;
 import com.holonplatform.vaadin7.navigator.annotations.ViewParameter;
 import com.holonplatform.vaadin7.navigator.annotations.WindowView;
+
+
 import com.vaadin.navigator.ViewChangeListener.ViewChangeEvent;
+
+import java.io.Serial;
 import com.vaadin.spring.annotation.SpringView;
 import com.vaadin.ui.VerticalLayout;
 import com.vaadin.ui.themes.ValoTheme;
@@ -37,6 +41,7 @@ import com.vaadin.ui.themes.ValoTheme;
 @SpringView(name = "view")
 public class View extends VerticalLayout implements com.vaadin.navigator.View {
 
+	@Serial
 	private static final long serialVersionUID = 1L;
 
 	@ViewParameter

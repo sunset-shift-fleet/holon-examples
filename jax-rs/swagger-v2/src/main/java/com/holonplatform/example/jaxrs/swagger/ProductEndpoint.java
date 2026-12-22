@@ -113,7 +113,7 @@ public class ProductEndpoint {
 		if (product == null) {
 			return Response.status(Status.BAD_REQUEST).entity("Missing product").build();
 		}
-		if (!product.getValueIfPresent(ID).isPresent()) {
+		if (product.getValueIfPresent(ID).isEmpty()) {
 			return Response.status(Status.BAD_REQUEST).entity("Missing product id").build();
 		}
 		return datastore.query().target(TARGET).filter(ID.eq(product.getValue(ID))).findOne(PRODUCT).map(p -> {

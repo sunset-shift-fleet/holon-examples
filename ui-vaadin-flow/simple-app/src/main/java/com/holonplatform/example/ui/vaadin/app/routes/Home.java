@@ -21,6 +21,8 @@ import static com.holonplatform.example.ui.vaadin.app.model.Product.TARGET;
 
 import javax.annotation.PostConstruct;
 
+import java.io.Serial;
+
 import org.springframework.beans.factory.annotation.Autowired;
 
 import com.holonplatform.core.datastore.Datastore;
@@ -36,6 +38,7 @@ import com.vaadin.flow.router.Route;
 @PageTitle("Products")
 public class Home extends VerticalLayout {
 
+	@Serial
 	private static final long serialVersionUID = 1L;
 
 	@Autowired
